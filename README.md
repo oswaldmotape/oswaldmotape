@@ -17,11 +17,11 @@
 
 ### ⭐ Recent Stars
 
+- [RanaKhan77/Exposure-Check-OSINT](https://github.com/RanaKhan77/Exposure-Check-OSINT) - Self-hosted OSINT exposure checker — is your email, username, phone or password leaked? Keyless sources: breaches, infostealer logs, COMB credentials, HIBP k-anonymity, 200-platform username grid. Docker one-command install, no API keys, no AI, Apache-2.0.
 - [denislupookov/altersend](https://github.com/denislupookov/altersend) - Send files directly between devices over the internet - no cloud storage, no size limits.
 - [SaxoBank/openapi-foundational-samples-python](https://github.com/SaxoBank/openapi-foundational-samples-python) - Sample code demonstrating OpenAPI interactions in Python
 - [OISF/suricata](https://github.com/OISF/suricata) - Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Security Monitoring engine developed by the OISF and the Suricata community.
 - [MuchaTech/muchatech-hugo](https://github.com/MuchaTech/muchatech-hugo) - Cybersecurity Focused Company
-- [theshyhat/hackerfrogs](https://github.com/theshyhat/hackerfrogs) - 
 
 ### 📫 How to reach me:
   - Youtube   : <https://youtube.com/muchatech>
